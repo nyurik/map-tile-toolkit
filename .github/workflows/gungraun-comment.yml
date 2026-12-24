@@ -51,7 +51,7 @@ jobs:
           fi
           echo "number=$pr" >> "$GITHUB_OUTPUT"
       - if: steps.pr.outputs.number != ''
-        uses: marocchino/sticky-pull-request-comment@v3.0.5
+        uses: marocchino/sticky-pull-request-comment@v4.0.2
         with:
           header: instruction-counts
           number_force: ${{ steps.pr.outputs.number }}
